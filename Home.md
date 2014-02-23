@@ -18,9 +18,11 @@ It supports the followings:
   + `log` logarithmic function
   + `  ` multiply
   + `/` invert
+  + `1` unity
   + `exp` exponential function
   + `+` add
   + `-` negate
+  + `0` zero
   + `†` conjugate
 + Logarithmic representation
   + a.b.c = a.b + 2πi × 0.c
