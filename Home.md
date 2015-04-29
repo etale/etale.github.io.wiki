@@ -11,7 +11,7 @@ It supports the followings:
   + `↓` pop
   + `←` backspace
 + Planck Unit System
-  + `g` gram
+  + `kg` kilogram
   + `m` meter
   + `s` second
 + Complex numbers
